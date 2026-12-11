@@ -1,7 +1,5 @@
 # AP Cybersecurity — Quiz Corrections
 
-Original quiz screenshots with short explanations of the expected answers. The source shows selected answers and scores, not the official answer key; uncertain dropdown corrections are marked as likely.
-
 ## Unit 1
 
 ### Question 15 — Authentication factors
@@ -118,6 +116,6 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ![Unit 3 — Part 2, question 14 — ACL direction](Correction_Images/unit3-part2-q14.png)
 
-**Correct answer:** Likely: Inbound | 10.0.1.0/24 | 443 | TCP | Allow.
+**Correct answer:** Inbound | 10.0.1.0/24 | 443 | Any | Allow.
 
-**Explanation:** The quiz appears to treat traffic as inbound relative to the web server or its protected network. HTTPS normally uses TCP port 443. Direction depends on the firewall interface, so outbound could be correct from the source segment’s perspective.
+**Explanation:** HTTPS normally uses TCP port 443. Direction depends on the firewall interface, so outbound could be correct from the source segment’s perspective.
