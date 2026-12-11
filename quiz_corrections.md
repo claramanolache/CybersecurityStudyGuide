@@ -1,12 +1,10 @@
 # AP Cybersecurity — Quiz Corrections
 
-Original quiz screenshots with short explanations of the expected answers. The source shows selected answers and scores, not the official answer key; uncertain dropdown corrections are marked as likely.
-
 ## Unit 1
 
 ### Question 15 — Authentication factors
 
-![Unit 1, question 15 — Authentication factors](images/unit1-q15.png)
+![Unit 1, question 15 — Authentication factors](Correction_Images/unit1-q15.png)
 
 **Correct answer:** Something you are.
 
@@ -14,7 +12,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 03 — Password attacks
 
-![Unit 1, question 03 — Password attacks](images/unit1-q03.png)
+![Unit 1, question 03 — Password attacks](Correction_Images/unit1-q03.png)
 
 **Correct answer:** Brute-force attacks.
 
@@ -24,7 +22,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 02 — Password strength
 
-![Unit 2, question 02 — Password strength](images/unit2-q02.png)
+![Unit 2, question 02 — Password strength](Correction_Images/unit2-q02.png)
 
 **Correct answer:** `apple-spoon-horse-painting`
 
@@ -32,7 +30,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 04 — Prompt sanitization
 
-![Unit 2, question 04 — Prompt sanitization](images/unit2-q04.png)
+![Unit 2, question 04 — Prompt sanitization](Correction_Images/unit2-q04.png)
 
 **Correct answer:** Cleaning inputs to remove or neutralize hidden malicious commands before the AI processes them.
 
@@ -40,7 +38,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 09 — Threat actors
 
-![Unit 2, question 09 — Threat actors](images/unit2-q09.png)
+![Unit 2, question 09 — Threat actors](Correction_Images/unit2-q09.png)
 
 **Correct answer:** Transnational criminal organization.
 
@@ -48,7 +46,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 10 — CIA triad and asset categories
 
-![Unit 2, question 10 — CIA triad and asset categories](images/unit2-q10.png)
+![Unit 2, question 10 — CIA triad and asset categories](Correction_Images/unit2-q10.png)
 
 **Correct answer:** Confidentiality; likely Reputation + Data, and Financial Resources + Intellectual Property.
 
@@ -56,7 +54,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 13 — Physical network risk
 
-![Unit 2, question 13 — Physical network risk](images/unit2-q13.png)
+![Unit 2, question 13 — Physical network risk](Correction_Images/unit2-q13.png)
 
 **Correct answer:** Moderate risk, because the noncritical equipment could serve as a foothold to access other resources.
 
@@ -64,7 +62,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 20 — Malware propagation
 
-![Unit 2, question 20 — Malware propagation](images/unit2-q20.png)
+![Unit 2, question 20 — Malware propagation](Correction_Images/unit2-q20.png)
 
 **Correct answer:** Worm.
 
@@ -74,7 +72,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 09 — Hidden malware
 
-![Unit 3 — Part 1, question 09 — Hidden malware](images/unit3-part1-q09.png)
+![Unit 3 — Part 1, question 09 — Hidden malware](Correction_Images/unit3-part1-q09.png)
 
 **Correct answer:** Rootkit.
 
@@ -82,7 +80,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 14 — IP address masking
 
-![Unit 3 — Part 1, question 14 — IP address masking](images/unit3-part1-q14.png)
+![Unit 3 — Part 1, question 14 — IP address masking](Correction_Images/unit3-part1-q14.png)
 
 **Correct answer:** NAT (Network Address Translation).
 
@@ -90,7 +88,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 20 — ARP poisoning
 
-![Unit 3 — Part 1, question 20 — ARP poisoning](images/unit3-part1-q20.png)
+![Unit 3 — Part 1, question 20 — ARP poisoning](Correction_Images/unit3-part1-q20.png)
 
 **Correct answer:** Trick devices into sending traffic through the attacker’s device instead of the correct one.
 
@@ -98,7 +96,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 27 — Wireless security
 
-![Unit 3 — Part 1, question 27 — Wireless security](images/unit3-part1-q27.png)
+![Unit 3 — Part 1, question 27 — Wireless security](Correction_Images/unit3-part1-q27.png)
 
 **Correct answer:** WPA3 (specifically WPA3-Personal).
 
@@ -108,7 +106,7 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 11 — Firewall selection
 
-![Unit 3 — Part 2, question 11 — Firewall selection](images/unit3-part2-q11.png)
+![Unit 3 — Part 2, question 11 — Firewall selection](Correction_Images/unit3-part2-q11.png)
 
 **Correct answer:** A next-generation firewall (NGFW), because it can inspect packet payloads and filter by application type.
 
@@ -116,8 +114,8 @@ Original quiz screenshots with short explanations of the expected answers. The s
 
 ### Question 14 — ACL direction
 
-![Unit 3 — Part 2, question 14 — ACL direction](images/unit3-part2-q14.png)
+![Unit 3 — Part 2, question 14 — ACL direction](Correction_Images/unit3-part2-q14.png)
 
-**Correct answer:** Likely: Inbound | 10.0.1.0/24 | 443 | TCP | Allow.
+**Correct answer:** Inbound | 10.0.1.0/24 | 443 | Any | Allow.
 
-**Explanation:** The quiz appears to treat traffic as inbound relative to the web server or its protected network. HTTPS normally uses TCP port 443. Direction depends on the firewall interface, so outbound could be correct from the source segment’s perspective.
+**Explanation:** HTTPS normally uses TCP port 443. Direction depends on the firewall interface, so outbound could be correct from the source segment’s perspective.
